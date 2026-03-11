@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiBuddy - Chat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>DigiBuddy AI</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="chat.html" class="active">Chat</a>
+                <a href="oefeningen.html">Oefeningen</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Chat met DigiBuddy</h2>
+            <p>Stel een vraag over Nederlands, Wiskunde, Engels of informatica!</p>
+
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Berichten verschijnen hier via JavaScript -->
+                </div>
+                
+                <div class="chat-input-area">
+                    <input type="text" id="userInput" placeholder="Typ je vraag hier..." onkeypress="if(event.key==='Enter') verstuurBericht()">
+                    <button onclick="verstuurBericht()">Verstuur</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>DigiBuddy AI - Informatica Eindproject 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

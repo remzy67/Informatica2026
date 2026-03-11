@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiBuddy - Oefeningen</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>DigiBuddy AI</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="chat.html">Chat</a>
+                <a href="oefeningen.html" class="active">Oefeningen</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Oefeningen maken</h2>
+            <p>Test je kennis met meerkeuzevragen. Kies een vak en begin!</p>
+
+            <div class="oefening-container">
+                <div class="oefening-header">
+                    <h3 id="vak-titel">Nederlands</h3>
+                    <select id="vak-selector" class="vak-selector" onchange="wisselVak()">
+                        <option value="nederlands">Nederlands</option>
+                        <option value="wiskunde">Wiskunde</option>
+                        <option value="engels">Engels</option>
+                    </select>
+                </div>
+
+                <div id="vraag-container">
+                    <div class="vraag" id="vraag-tekst">
+                        Wat is de juiste spelling?
+                    </div>
+                    
+                    <div class="antwoorden" id="antwoorden-container">
+                        <!-- Antwoorden worden hier via JavaScript ingeladen -->
+                    </div>
+
+                    <div id="feedback" class="feedback" style="display: none;"></div>
+
+                    <div style="display: flex; justify-content: space-between;">
+                        <button id="controleerBtn" class="btn" onclick="controleerAntwoord()">Controleer</button>
+                        <button id="volgendeBtn" class="btn btn-secondary" onclick="volgendeVraag()" disabled>Volgende vraag</button>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; text-align: center;">
+                    <p>Vraag <span id="huidige-vraag">1</span> van <span id="totaal-vragen">10</span></p>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="dashboard.html" class="btn">Terug naar dashboard</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>DigiBuddy AI - Informatica Eindproject 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiBuddy - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>DigiBuddy AI</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="chat.html">Chat</a>
+                <a href="oefeningen.html">Oefeningen</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Mijn Dashboard</h2>
+            <p>Welkom terug! Hier zie je hoe ver je bent met je oefeningen.</p>
+
+            <div class="card-container">
+                <div class="card">
+                    <h3>Nederlands</h3>
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>Voortgang</span>
+                            <span id="nederlands-procent">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="nederlands-voortgang" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <p id="nederlands-score">0/10 vragen goed</p>
+                </div>
+
+                <div class="card">
+                    <h3>Wiskunde</h3>
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>Voortgang</span>
+                            <span id="wiskunde-procent">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="wiskunde-voortgang" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <p id="wiskunde-score">0/10 vragen goed</p>
+                </div>
+
+                <div class="card">
+                    <h3>Engels</h3>
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>Voortgang</span>
+                            <span id="engels-procent">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="engels-voortgang" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <p id="engels-score">0/10 vragen goed</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 30px; display: flex; gap: 20px; justify-content: center;">
+                <a href="chat.html" class="btn">Stel een vraag</a>
+                <a href="oefeningen.html" class="btn btn-secondary">Maak oefeningen</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>DigiBuddy AI - Informatica Eindproject 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
